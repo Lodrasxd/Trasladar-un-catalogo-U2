@@ -4,6 +4,7 @@ namespace CatalogoRecursivo
 {
     class Program
     {
+
         static void Main(string[] args)
         {
             Console.WriteLine("Recursion Examples");
